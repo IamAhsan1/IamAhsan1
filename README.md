@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:06b6d4&height=220&section=header&text=Muhammad%20Ahsan%20Khan&fontSize=48&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20MERN%20%26%20PERN%20%E2%80%A2%20TypeScript&descAlignY=62&descSize=17&descColor=e9e6ff" width="100%"/>
+<img src="./header.svg" alt="Muhammad Ahsan Khan - Software Engineer" width="100%"/>
 
 <a href="https://www.linkedin.com/in/ahsan-khan-18015b247"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:iamahsan080@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -16,7 +16,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:06b6d4&height=3&section=header&width=100%" width="100%"/>
+<hr/>
 
 <h2 align="center">👨‍💻 About Me</h2>
 
@@ -33,7 +33,7 @@
 </td></tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:06b6d4&height=3&section=header&width=100%" width="100%"/>
+<hr/>
 
 <h2 align="center">🧰 Tech Stack</h2>
 
@@ -65,7 +65,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:06b6d4&height=3&section=header&width=100%" width="100%"/>
+<hr/>
 
 <h2 align="center">💼 Experience</h2>
 
@@ -96,7 +96,7 @@
 
 <p align="center"><b>Frontend Developer Intern</b> · Sync Intern · Aug 2023 – Sep 2023</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:06b6d4&height=3&section=header&width=100%" width="100%"/>
+<hr/>
 
 <h2 align="center">🚀 Featured Projects</h2>
 
@@ -157,7 +157,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:06b6d4&height=3&section=header&width=100%" width="100%"/>
+<hr/>
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
@@ -170,17 +170,9 @@
 
 <img src="https://streak-stats.demolab.com?user=IamAhsan1&theme=tokyonight&hide_border=true&border_radius=10" />
 
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/IamAhsan1/IamAhsan1/output/trophy.svg" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IamAhsan1&theme=tokyo-night&hide_border=true&area=true&bg_color=00000000" />
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:06b6d4&height=3&section=header&width=100%" width="100%"/>
+<hr/>
 
 <h2 align="center">🎓 Education &amp; Certifications</h2>
 
@@ -207,6 +199,5 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:8b5cf6,100:6366f1&height=120&section=footer&width=100%"/>
 
 </div>
