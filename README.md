@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:06b6d4&height=220&section=header&text=Muhammad%20Ahsan%20Khan&fontSize=48&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Full-Stack%20Developer%20%E2%80%A2%20WordPress%20and%20Shopify%20Expert%20%E2%80%A2%20Backend%20Engineer&descAlignY=62&descSize=17&descColor=e9e6ff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:06b6d4&height=220&section=header&text=Muhammad%20Ahsan%20Khan&fontSize=48&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20MERN%20%26%20PERN%20%E2%80%A2%20TypeScript&descAlignY=62&descSize=17&descColor=e9e6ff" width="100%"/>
 
 <a href="https://www.linkedin.com/in/ahsan-khan-18015b247"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:iamahsan080@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=90&lines=Building+responsive+WordPress+%26+Shopify+stores+%F0%9F%8C%90;Crafting+custom+React+components+%2B+backend+APIs+%E2%9A%99%EF%B8%8F;CS+Graduate+2026+%40+NUML+Lahore+%F0%9F%8E%93" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=90&lines=Building+full-stack+apps+with+TypeScript+%E2%9A%99%EF%B8%8F;React+%2B+Node.js+%2B+PostgreSQL+%2F+MongoDB+%F0%9F%9A%80;CS+Graduate+2026+%40+NUML+Lahore+%F0%9F%8E%93" />
 
 <br/>
 
@@ -23,13 +23,12 @@
 <table align="center">
 <tr><td>
 
-🎓&nbsp;&nbsp;Computer Science graduate <b>(CGPA 3.64/4.00)</b> from <b>National University of Modern Languages (NUML), Lahore</b> — Class of 2026<br/><br/>
-💼&nbsp;&nbsp;Freelance <b>Web Developer</b>, building and customizing websites for clients across <b>Dubai / UAE</b><br/><br/>
-🛠️&nbsp;&nbsp;Former <b>Web Developer @ Tatwir.ae</b> — shipped 15+ responsive WordPress sites including full e-commerce stores<br/><br/>
-🧩&nbsp;&nbsp;Comfortable across the stack: <b>WordPress + Elementor</b>, <b>Shopify Liquid theme development</b>, and <b>React / Node.js</b> custom builds<br/><br/>
-🏆&nbsp;&nbsp;NUML Project Exhibition Winner · Prime Minister's Laptop Award 2025 · Highest Run Scorer — NUML Sports Festival (Cricket)<br/><br/>
-📍&nbsp;&nbsp;Based in Lahore, Pakistan — working remotely with international clients<br/><br/>
-🌱&nbsp;&nbsp;Currently exploring <b>AI-assisted development workflows</b> (LangChain, OpenAI API)
+🎓&nbsp;&nbsp;Computer Science graduate <b>(CGPA 3.64/4.00)</b> from <b>NUML, Lahore</b> — Class of 2026<br/><br/>
+🚀&nbsp;&nbsp;<b>Trainee Software Engineer @ Nextbridge</b> — 5-month full-stack program (MERN, with major projects on PERN)<br/><br/>
+🛠️&nbsp;&nbsp;Former <b>Web Developer @ Tatwir.ae</b> — 25+ WordPress, WooCommerce and Shopify websites<br/><br/>
+💼&nbsp;&nbsp;Freelance <b>Web Developer</b> for clients across <b>Dubai / UAE</b><br/><br/>
+🏆&nbsp;&nbsp;NUML Project Exhibition Winner · Prime Minister's Laptop Award 2025<br/><br/>
+📍&nbsp;&nbsp;Based in Lahore, Pakistan
 
 </td></tr>
 </table>
@@ -40,36 +39,24 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2200&pause=600&color=8B5CF6&center=true&vCenter=true&repeat=true&width=700&height=35&lines=JavaScript+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+Node.js;WordPress+%E2%80%A2+Elementor+%E2%80%A2+Shopify+Liquid;MongoDB+%E2%80%A2+MySQL+%E2%80%A2+Docker+%E2%80%A2+AWS" />
+<img src="https://img.shields.io/badge/Languages%20%26%20Frontend-6366f1?style=for-the-badge"/>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,react,tailwind,wordpress&theme=dark" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Languages-6366f1?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Backend%20%26%20Databases-8b5cf6?style=for-the-badge"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=js,ts,cs,cpp,html,css&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mongodb,mysql,redis&theme=dark" />
 
-<br/><br/><br/>
-
-<img src="https://img.shields.io/badge/Frontend-8b5cf6?style=for-the-badge&logoColor=white"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=react,bootstrap,wordpress&theme=dark&perline=6" />
 
-<br/><br/><br/>
-
-<img src="https://img.shields.io/badge/Backend%20%26%20Databases-8b5cf6?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/DevOps%20%26%20Tools-06b6d4?style=for-the-badge"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,mongodb,mysql&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=docker,nginx,aws,git,github,githubactions,vitest&theme=dark" />
 
-<br/><br/><br/>
-
-<img src="https://img.shields.io/badge/Tools%20%26%20Platforms-06b6d4?style=for-the-badge&logoColor=white"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vscode,figma&theme=dark&perline=6" />
 
-<br/><br/><br/>
-
-<img src="https://img.shields.io/badge/AI%20%2F%20Integrations-06b6d4?style=for-the-badge&logoColor=white"/>
-<br/><br/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/Stripe-626CD9?style=for-the-badge&logo=stripe&logoColor=white"/>
@@ -86,26 +73,28 @@
 <tr>
 <td width="50%" valign="top">
 
-<h3>🏢 Web Developer</h3>
-<b>Tatwir.ae</b> · Aug 2024 – Aug 2025 · Remote
+<h3>🚀 Trainee Software Engineer</h3>
+<b>Nextbridge</b> · Jul 2026 – Dec 2026 · Lahore
 
-- Built &amp; customized 15+ responsive WordPress sites, incl. end-to-end e-commerce stores
-- Developed interactive React.js UI components for custom frontend features
-- Built RESTful APIs with Node.js + Express for custom data routing
-- Optimized page speed, fixed cross-browser bugs across all live projects
+- TypeScript and MERN program, with major projects on PERN
+- Layered architecture, Zod validation, JWT/RBAC, Redis, BullMQ
+- Git PR reviews, CI/CD and Docker Compose
 
 </td>
 <td width="50%" valign="top">
 
-<h3>💻 Frontend Developer Intern</h3>
-<b>Sync Intern</b> · Aug 2023 – Sep 2023 · Remote
+<h3>🏢 Web Developer</h3>
+<b>Tatwir.ae</b> · Jun 2025 – Jun 2026 · Remote
 
-- Built responsive interfaces using HTML, CSS, and JavaScript
-- Assisted in UI component design and cross-browser testing
+- 25+ responsive WordPress and WooCommerce sites, plus Shopify storefronts
+- Custom sections, UI components and plugin/CRM integrations
+- Page speed, cross-browser and reliability improvements
 
 </td>
 </tr>
 </table>
+
+<p align="center"><b>Frontend Developer Intern</b> · Sync Intern · Aug 2023 – Sep 2023</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:06b6d4&height=3&section=header&width=100%" width="100%"/>
 
@@ -115,26 +104,48 @@
 <tr>
 <td width="50%" valign="top">
 
+<h3>⚡ <a href="https://github.com/IamAhsan1/dealdrop">DealDrop</a></h3>
+<i>Flash-deal reservation platform</i><br/>
+<code>TypeScript</code> <code>Express</code> <code>PostgreSQL</code> <code>Redis</code> <code>BullMQ</code> <code>React</code> <code>Docker</code>
+
+- Load tested with 1,000 concurrent users, zero overselling
+- Row-level locking and duplicate-request protection
+- Real-time stock updates via SSE, 94 automated tests
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🏥 CuraLink</h3>
+<i>Healthcare appointment and document platform</i><br/>
+<code>TypeScript</code> <code>Express</code> <code>PostgreSQL</code> <code>Prisma</code> <code>AWS S3</code> <code>React</code>
+
+- Multi-role access control with Google OAuth
+- Double-booking prevention with transactional locks
+- Private S3 document vault, 281 automated tests
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <h3>🏏 Sports Social Platform</h3>
-<i>Final Year Project — cross-platform booking &amp; team coordination app</i>
+<i>Final Year Project</i><br/>
+<code>React Native</code> <code>Node.js</code> <code>MongoDB</code> <code>Socket.IO</code> <code>Stripe</code>
 
-<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white"/> <img src="https://img.shields.io/badge/Stripe-626CD9?style=flat-square&logo=stripe&logoColor=white"/>
-
-- Stripe Payment Intents for secure transactions
-- JWT auth with OTP email verification (Nodemailer)
-- Real-time chat &amp; notifications via Socket.IO
+- Venue booking and team coordination with Stripe payments
+- JWT auth with OTP email verification
+- Real-time chat and notifications
 
 </td>
 <td width="50%" valign="top">
 
 <h3>📅 WP Events Calendar Plugin</h3>
-<i>Production-grade WordPress plugin for event management</i>
+<i>WordPress plugin for event management</i><br/>
+<code>WordPress</code> <code>PHP</code> <code>JavaScript</code> <code>HubSpot</code> <code>Elementor</code>
 
-<img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white"/> <img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white"/>
-
-- Custom Elementor widget + HubSpot CRM form integration
-- AJAX-powered filtering &amp; modal detail views, no page reloads
-- Security hardened: nonces, rate limiting, output escaping
+- Custom Elementor widget and HubSpot form integration
+- AJAX filtering and modal detail views
+- Nonces, rate limiting and output escaping
 
 </td>
 </tr>
@@ -142,7 +153,7 @@
 
 <div align="center">
 
-💡 <i>More client work — Shopify storefronts, custom Liquid sections, and WordPress landing pages — is delivered directly to clients under NDA. Ask me for a portfolio walkthrough!</i>
+💡 <i>More client work (Shopify storefronts, custom Liquid sections, WordPress landing pages) is delivered directly to clients under NDA. Ask me for a portfolio walkthrough!</i>
 
 </div>
 
@@ -163,14 +174,10 @@
 
 <img src="https://raw.githubusercontent.com/IamAhsan1/IamAhsan1/output/trophy.svg" />
 
-</div>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:06b6d4&height=3&section=header&width=100%" width="100%"/>
-
-<h2 align="center">📈 Activity Graph</h2>
-
-<div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=IamAhsan1&theme=tokyo-night&hide_border=true&area=true&bg_color=00000000" />
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:06b6d4&height=3&section=header&width=100%" width="100%"/>
@@ -188,13 +195,11 @@
 </td></tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:06b6d4&height=3&section=header&width=100%" width="100%"/>
-
 <div align="center">
 
 <h2>🤝 Let's Connect</h2>
 
-<i>I'm open to freelance WordPress/Shopify projects and full-stack roles.</i>
+<i>Open to software engineer and full-stack roles, and freelance WordPress/Shopify projects.</i>
 
 <br/><br/>
 
